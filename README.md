@@ -1,70 +1,19 @@
-# vanguardeira-project
-![Linux](https://img.shields.io/badge/Linux-Armbian-red)
-![ARM](https://img.shields.io/badge/Architecture-ARM-blue)
-![Status](https://img.shields.io/badge/Status-Active-green)
-![Hardware](https://img.shields.io/badge/Hardware-RK322x-orange)
-![License](https://img.shields.io/badge/License-MIT-yellow)
-![Focus](https://img.shields.io/badge/Focus-Educational%20Infrastructure-lightgrey)
-![Deployment](https://img.shields.io/badge/Deployment-Low--Cost-important)
+# Vanguardeira • ARM Linux workstations for education
 
-Infrastructure and educational technology project developed in partnership with the Escola de Sargentos das Armas (ESA).
+**60+ TV Boxes** were repurposed as lightweight Linux workstations for classrooms and labs in partnership with the Escola de Sargentos das Armas (ESA).
 
-The project focused on transforming seized and donated TV Box devices into fully functional Linux-based educational workstations.
+I helped prepare the hardware, deploy Linux, configure networking and security settings, and test the workstations before classroom use.
 
-## Overview
+[Estudo de caso em português](https://lteodoro780.github.io/casos/sala-vanguardeira.html) · [Project context](PROJECT_CONTEXT.md) · [Photo gallery](Gallery.md)
 
-Vanguardeira was created to promote:
+![Linux desktop running on a repurposed ARM device](https://github.com/user-attachments/assets/abeb1a24-789e-4bc5-b4e3-2135ab5aa82c)
 
-* Technological reuse
-* Sustainable computing
-* Low-cost infrastructure
-* Educational accessibility
-* Embedded Linux deployment
+## Deployment notes
 
-More than 60 TV Box devices were converted into operational Linux systems for educational and laboratory environments.
+| Stage | What to review |
+| --- | --- |
+| Identify the device | [Hardware notes](docs/hardware.md) |
+| Prepare a workstation | [Installation](docs/installation.md) and [network setup](docs/network.md) |
+| Check usability | [Optimization](docs/optimization.md) and [troubleshooting](docs/troubleshooting.md) |
 
-## Areas of Participation
-
-* Linux deployment
-* Embedded operating systems
-* Network configuration
-* Infrastructure support
-* Hardware preparation
-* Security configuration
-* System testing and validation
-
-## Technologies
-
-* Linux
-* Armbian
-* ARM architecture
-* Embedded systems
-* Networking
-* Self-hosted infrastructure
-
-## Project Goals
-
-* Reuse low-cost hardware
-* Create stable educational workstations
-* Reduce infrastructure costs
-* Promote sustainable technology practices
-* Expand access to computing environments
-
-## Repository Structure
-
-```text
-docs/          Technical documentation (hardware, installation, network, optimization, troubleshooting)
-hardware/      Device specifications (in preparation)
-network/       Network and infrastructure notes (in preparation)
-deployment/    Deployment procedures (in preparation)
-images/        Screenshots and hardware images (in preparation)
-```
-
-## Documentation
-
-- [Hardware](docs/hardware.md)
-- [Installation](docs/installation.md)
-- [Network](docs/network.md)
-- [Optimization](docs/optimization.md)
-- [Troubleshooting](docs/troubleshooting.md)
-- [Roadmap](ROADMAP.md) · [Gallery](Gallery.md) · [Project context](PROJECT_CONTEXT.md)
+The [roadmap](ROADMAP.md) tracks work planned for the documentation.
